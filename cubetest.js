@@ -1,5 +1,5 @@
 
-import RubiksCube from './rubikscube.js';
+import {RubiksCube} from './index.js';
 
 let knownstatus = "YWBYYGGWROBWOROBROGROBGWGGBWGROOBRRRGOWYBGBRYOYYWWYYBW";
 const magiccube = new RubiksCube();

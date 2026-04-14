@@ -2,12 +2,16 @@
   "name": "rubikscube",
   "version": "1.0.0",
   "type": "module",
-  "main": "cubetest.js",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/haveaspace/rubikscube.git"
+  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node cubetest.js"
   },
   "keywords": [],
-  "author": "haveatime",
+  "author": "haveaspace",
   "license": "MIT",
-  "description": "code for rubikscube"
+  "description": "a javascript code for rubikscube"
 }
